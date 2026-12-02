@@ -1,0 +1,8 @@
+{
+  "name": "VerbUp",
+  "description": "Interactive English Simple Present learning platform with linguistic error classification, persistent attempt telemetry, and Big Data weakness analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
